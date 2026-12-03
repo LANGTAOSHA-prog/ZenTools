@@ -360,7 +360,8 @@
         { slug: "bilclean", jp: "ビルクリーニング", cn: "大楼清洁", n: 540, cat: "svc" },
         { slug: "unsou",    jp: "自動車運送業", cn: "汽车运输业", n: 490, cat: "svc" },
         { slug: "gaishoku", jp: "外食業", cn: "餐饮业", n: 430, cat: "svc" },
-        { slug: "butsuryu", jp: "物流倉庫", cn: "物流仓库", n: 300, cat: "svc", note: "仅 1 号 ・ 模考 40 分钟 / 60% 合格" },
+        { slug: "butsuryu", jp: "物流倉庫", cn: "物流仓库", n: 300, cat: "svc", note: "仅 1 号 ・ 模考 40 分钟 / 60% 合格",
+          alt: { label: "国内版 butsuryu.zentools.xyz", url: "https://butsuryu.zentools.xyz" } },
         { slug: "kensetsu", jp: "建設", cn: "建设（入口站）", n: null, cat: "build", note: "建设分野入口，备考内容见下方建设专区" },
         { slug: "jftbasic", jp: "JFT-Basic", cn: "日本语基础测试", n: 1922, cat: "lang", note: "语言考试类 ・ 特定技能 1 号日语要件" }
       ];
@@ -471,7 +472,7 @@
           html += '<section class="block"><div class="block-head"><h2>分野拆分站</h2><span class="jp-sub">分野別サイト</span></div>' +
             '<p class="block-note">16 站统一规则：邮箱注册 / 登录、进度云同步、每库免费 5 题 + VIP 码解锁全库；模考随机抽题默认 30 问 / 45 分钟 / 75% 合格（物流倉庫为 40 分钟 / 60%）。各站账号独立。</p>' +
             '<div class="grid">' + splits.map(function (s) {
-              return cardHTML({ jp: s.jp, cn: s.cn, n: s.n, note: s.note, url: SPLIT_BASE + s.slug + SPLIT_TAIL });
+              return cardHTML({ jp: s.jp, cn: s.cn, n: s.n, note: s.note, alt: s.alt, url: SPLIT_BASE + s.slug + SPLIT_TAIL });
             }).join("") + "</div></section>";
         }
 
